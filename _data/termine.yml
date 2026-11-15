@@ -1,0 +1,31 @@
+# Termine für die Website.
+# Ein Eintrag erscheint auf der Startseite und unter /termine/, solange "ende" nicht in der Vergangenheit liegt.
+# Achtung: GitHub Pages baut die Seite nur bei einem Push neu. Vergangene Termine verschwinden also erst beim nächsten Push.
+#
+# Felder:
+#   titel  – Name der Veranstaltung
+#   datum  – so, wie das Datum angezeigt werden soll (freier Text)
+#   ende   – letzter Tag der Veranstaltung im Format JJJJ-MM-TT (in Anführungszeichen)
+#   ort    – optional
+#   text   – kurze Beschreibung
+#   link   – Seite mit mehr Informationen
+
+- titel: "Tantra: Geheimnisse der Lebensenergie"
+  datum: "4. – 6. Dezember 2026"
+  ende: "2026-12-06"
+  ort: "Wien"
+  text: "Das 2. Seminar aus der Reihe „Geheimnisse“: für alle, die schon erste Tantra-Erfahrungen gemacht haben. Lerne, wie du den Energiestrom in deinem Körper aktivierst."
+  link: "https://www.tantra.vision/seminar/geheimnisse-der-lebenslust-2/"
+
+- titel: "Tantra: Geheimnisse der Lebenslust"
+  datum: "30. April – 2. Mai 2027"
+  ende: "2027-05-02"
+  ort: "Wien"
+  text: "Tantra-Seminar für Einsteiger: Berührung, Spiritualität, Schattenarbeit – und eine Männerrunde."
+  link: "https://www.tantra.vision/seminar/geheimnisse-der-lebenslust/"
+
+- titel: "Breath & Ice"
+  datum: "Juli 2027 – genauer Termin folgt"
+  ende: "2027-07-31"
+  text: "Bewusste Atmung und das Eisbad: Erlebe, wie du in der Kälte ruhig und klar bleibst."
+  link: "/kaelte/"

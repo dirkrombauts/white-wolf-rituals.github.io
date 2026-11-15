@@ -1,0 +1,22 @@
+{% assign heute = site.time | date: "%Y-%m-%d" %}
+{% assign anzahl = 0 %}
+<div class="row g-4">
+{% for t in site.data.termine %}
+  {% if t.ende >= heute %}
+  {% assign anzahl = anzahl | plus: 1 %}
+  <div class="col-lg-6">
+    <div class="card h-100 termin">
+      <div class="card-body">
+        <h3 class="card-title h4">{{ t.titel }}</h3>
+        <p class="card-subtitle mb-2 text-white">{{ t.datum }}{% if t.ort %} · {{ t.ort }}{% endif %}</p>
+        <p class="card-text">{{ t.text }}</p>
+        {% if t.link %}<a href="{{ t.link }}" class="card-link"{% if t.link contains "://" %} target="_blank" rel="noopener"{% endif %}>Mehr Info …</a>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+{% endfor %}
+</div>
+{% if anzahl == 0 %}
+<p>Aktuell sind keine Termine ausgeschrieben. Wenn du informiert werden willst, sobald es neue gibt, <a href="mailto:office@white-wolf-rituals.com">schreib mir</a>.</p>
+{% endif %}

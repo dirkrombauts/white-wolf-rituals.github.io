@@ -57,13 +57,24 @@ body {
 }
 
 #footer {
-    margin: 5em 0;
+    margin: 3em 0 1.5em;
+    padding-top: 1em;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.875rem;
+}
+
+#footer a {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#footer a:hover {
+    color: rgba(255, 255, 255, 0.85);
 }
 
 #footer li {
     float: left;
     margin-right: 1.5em;
-    margin-bottom: 1.5em;
+    margin-bottom: 0.5em;
 }
 
 #footer p {
@@ -91,4 +102,23 @@ a:hover {
 .navbar-brand:hover,
 .btn:hover {
     text-decoration: none;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 0.25rem;
+}
+
+.elements {
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+}
+
+.card-header a {
+    color: inherit;
+}
+
+.kontakt-karte {
+    margin-top: 3rem;
 }
