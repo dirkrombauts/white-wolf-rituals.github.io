@@ -1,0 +1,30 @@
+# Under construction: only index.html, 404.html, the logo and the favicon are published.
+# To bring the full site back, revert the commit that introduced this file.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
+  - _data
+  - packages
+  - css
+  - index_old.html
+  - impressum.html
+  - datenschutzerklaerung.html
+  - maenner
+  - kaelte
+  - alba-emoting
+  - tantra
+  - feuerlauf
+  - termine
+  - ueber-mich
+  - berge
+  - rituale
+  - wolf
+  - events
+  - img/DirkRombauts-bw.png
+  - img/dirk-home.jpg
+  - img/dirk-ueber-mich.jpg
+  - img/feuerlauf.jpg
+  - img/kaelte.jpg
+  - img/wolf.jpg
